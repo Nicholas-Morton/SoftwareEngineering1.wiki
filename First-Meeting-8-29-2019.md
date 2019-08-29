@@ -8,6 +8,16 @@
 
 ## Game
 
+- Blackjack
+
 ## Technology
 
+- Everyone knows Python
+- Probably gonna do most of this in Python
+- Frameworks and tools can be decided by people in the roles
+
 ## Roles
+
+- Front End: Ryan Kruger, Nic
+- Back End: Tyler, Ryan Bingham
+- Networking: Tamara 
